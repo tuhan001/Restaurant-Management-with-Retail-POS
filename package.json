@@ -1,0 +1,36 @@
+{
+  "name": "rasel-vai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vue 3 + Quasar restaurant management and retail POS app",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "keywords": [
+    "vue3",
+    "quasar",
+    "pinia",
+    "restaurant-pos"
+  ],
+  "author": "OpenAI Codex",
+  "license": "ISC",
+  "dependencies": {
+    "@quasar/extras": "^1.16.17",
+    "core-js": "^3.37.1",
+    "pinia": "^2.1.7",
+    "quasar": "^2.16.6",
+    "vue": "^3.4.29",
+    "vue-router": "^4.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.7",
+    "@babel/eslint-parser": "^7.24.7",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.26.0"
+  }
+}
